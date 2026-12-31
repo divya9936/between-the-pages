@@ -1,0 +1,32 @@
+# Gradle and Android build outputs
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# Android Studio and IntelliJ user-specific files
+.idea/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/caches/
+.idea/deploymentTargetSelector.xml
+*.iml
+
+# Local signing credentials; never commit these
+*.jks
+*.keystore
+keystore.properties
+
+# Satoshi font files are licensed downloads; install them locally with scripts/setup-fonts.ps1
+app/src/main/res/font/satoshi_*.ttf
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.github/copilot-instructions.md
